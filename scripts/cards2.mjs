@@ -12,7 +12,7 @@ import sharp from 'sharp';
 import { R } from '../src/brand/logo.ts';
 
 const CONFIG = {
-  phone: '+420 000 000 000', // TODO(owner): real number (placeholder on purpose)
+  phone: '+420 720 010 077',
   email: 'ruhor.company@seznam.cz',
   siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR COMPANY',
