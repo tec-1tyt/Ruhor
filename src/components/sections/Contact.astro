@@ -14,7 +14,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const d = t(lang);
 const c = d.contact;
-const digits = company.whatsappPhone ? company.whatsappPhone.replace(/\D/g, '') : null;
+const digits = company.phone ? company.phone.replace(/\D/g, '') : null;
 const waHref = digits && company.messengers.whatsapp ? `https://wa.me/${digits}?text=${encodeURIComponent(c.waText)}` : null;
 const tgHref = company.messengers.telegram ? `https://t.me/${company.messengers.telegram}` : null;
 const mailTo = `${mailHref}?subject=${encodeURIComponent(c.mailSubject)}&body=${encodeURIComponent(c.waText)}`;
@@ -24,7 +24,7 @@ const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComp
 type Reach = { id: string; icon: 'phone' | 'chat' | 'mail'; label: string; value: string; href: string; external?: boolean };
 const reach: Reach[] = [
   ...(telHref ? [{ id: 'call', icon: 'phone' as const, label: c.channels.call, value: company.phone!, href: telHref }] : []),
-  ...(waHref ? [{ id: 'whatsapp', icon: 'chat' as const, label: c.channels.whatsapp, value: company.whatsappPhone!, href: waHref, external: true }] : []),
+  ...(waHref ? [{ id: 'whatsapp', icon: 'chat' as const, label: c.channels.whatsapp, value: company.phone!, href: waHref, external: true }] : []),
   ...(tgHref ? [{ id: 'telegram', icon: 'chat' as const, label: d.dock.telegram, value: `@${company.messengers.telegram}`, href: tgHref, external: true }] : []),
   { id: 'email', icon: 'mail' as const, label: c.channels.email, value: company.email, href: mailTo },
 ];

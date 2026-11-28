@@ -17,7 +17,7 @@ import { R, GLYPHS, WORDMARK_LAYOUT, WORDMARK_SIZE } from '../src/brand/logo.ts'
 
 // ───────────── CONFIG ─────────────
 const CONFIG = {
-  phone: '+420 720 010 077',
+  phone: '+420 702 010 077',
   email: 'ruhor.company@seznam.cz',
   siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR Company',

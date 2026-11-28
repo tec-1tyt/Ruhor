@@ -13,10 +13,8 @@ export const company = {
   countryCode: 'CZ',
   email: 'ruhor.company@seznam.cz',
 
-  /** Phone for regular calls. Provided by the owner. */
-  phone: '+420 720 010 077' as string | null,
-  /** Number for WhatsApp (differs from the call number). Provided by the owner. */
-  whatsappPhone: '+420 702 010 077' as string | null,
+  /** Phone (also used for WhatsApp). Provided by the owner. */
+  phone: '+420 702 010 077' as string | null,
   /** TODO(owner): registered office street + number, e.g. 'Vinohradská 1234/56'. */
   street: null as string | null,
   /** TODO(owner): ZIP code of the registered office, e.g. '120 00'. */
@@ -27,8 +25,8 @@ export const company = {
   social: [] as { label: string; url: string }[],
 
   /**
-   * Messengers (WhatsApp uses `whatsappPhone`, Viber the call number). `telegram` = username without "@" (e.g. 'ruhor_company').
-   * `whatsapp` / `viber`: set to true if that number is on the messenger.
+   * Messengers (WhatsApp is on the phone number above). `telegram` = username without "@" (e.g. 'ruhor_company').
+   * `whatsapp` / `viber`: set to true if the phone number above is on that messenger.
    * Only channels that are filled in appear on the site (contact block + mobile contact bar).
    */
   messengers: { telegram: null as string | null, whatsapp: true, viber: false },
