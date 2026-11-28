@@ -19,7 +19,7 @@ import { R, GLYPHS, WORDMARK_LAYOUT, WORDMARK_SIZE } from '../src/brand/logo.ts'
 const CONFIG = {
   phone: '+420 000 000 000', // TODO(owner): real number (placeholder on purpose)
   email: 'ruhor.company@seznam.cz',
-  siteUrl: 'https://ruhor-website.vercel.app/', // TODO: replace with the final domain
+  siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR Company',
 };
 const QR_FROM = 'C:/Users/Tec-1/AppData/Local/Temp/claude/e593ecc021efd419/7a8060c7-8225-4560-8e76-1ae036c5925f/scratchpad/qr/';

@@ -14,7 +14,7 @@ import { R } from '../src/brand/logo.ts';
 const CONFIG = {
   phone: '+420 000 000 000', // TODO(owner): real number (placeholder on purpose)
   email: 'ruhor.company@seznam.cz',
-  siteUrl: 'https://ruhor-website.vercel.app/', // TODO: final domain
+  siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR COMPANY',
   ico: '29886856',
 };

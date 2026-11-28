@@ -16,10 +16,10 @@ import { R } from '../src/brand/logo.ts';
 const CONFIG = {
   phone: '+420 000 000 000', // TODO(owner): real number (placeholder on purpose)
   email: 'ruhor.company@seznam.cz',
-  siteUrl: 'https://ruhor-website.vercel.app/', // TODO: final domain
+  siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR COMPANY',
 };
-const QR_FROM = 'C:/Users/Tec-1/AppData/Local/Temp/claude/e593ecc021efd419/7a8060c7-8225-4560-8e76-1ae036c5925f/scratchpad/qr/';
+const QR_FROM = 'C:/Users/Tec-1/AppData/Local/Temp/claude/e593ecc021efd419/63c0d191-f43b-493e-bf1e-a62284eb815d/scratchpad/qr/';
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(root, 'brand', 'print-K');
