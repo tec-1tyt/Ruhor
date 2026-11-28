@@ -6,14 +6,11 @@ import tailwindcss from '@tailwindcss/vite';
 
 /**
  * Public site URL (used for canonical, hreflang, sitemap, Open Graph).
- * Priority: SITE_URL env → Vercel production domain → local dev.
- * Set SITE_URL in Vercel once a custom domain is connected.
+ * Priority: SITE_URL env → the company domain on Vercel builds → local dev.
  */
 const SITE =
   process.env.SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : 'http://localhost:4321');
+  (process.env.VERCEL ? 'https://ruhorcompany.com' : 'http://localhost:4321');
 
 // Fonts are self-hosted from src/assets/fonts (copied from @fontsource packages).
 // Unicode ranges match Fontsource subsets, so browsers download only what a page uses.
