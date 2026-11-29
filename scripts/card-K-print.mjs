@@ -14,7 +14,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { R } from '../src/brand/logo.ts';
 
 const CONFIG = {
-  phone: '+420 702 010 077',
+  phone: '+420 606 665 770', // main number for calls
+  phone2: '+420 702 010 077', // WhatsApp
   email: 'ruhor.company@seznam.cz',
   siteUrl: 'https://ruhorcompany.com/',
   fullName: 'RUHOR COMPANY',
@@ -89,7 +90,7 @@ async function face(side, lang) {
     <svg class="abs" style="left:0;top:0" width="${340 + 2 * B}" height="${220 + 2 * B}" fill="none" stroke="${C.brassDark}" stroke-width=".7">${arcs}</svg>
     <div class="in">
       <div class="abs" style="left:26px;top:26px;display:flex;align-items:center;gap:12px">${diamond(44, th.dia)}<div><div class="name" style="justify-content:flex-start;letter-spacing:.26em;font-size:9px"><b>${CONFIG.fullName}</b></div><div class="tag" style="margin-top:5px">${t.tag}</div></div></div>
-      <div class="abs" style="left:26px;top:96px;display:grid;gap:9px">${row(t.tel, CONFIG.phone)}${row(t.mail, CONFIG.email)}${row(t.web, shortUrl)}</div>
+      <div class="abs" style="left:26px;top:96px;display:grid;gap:9px">${row(t.tel, `${CONFIG.phone}<br>${CONFIG.phone2}`)}${row(t.mail, CONFIG.email)}${row(t.web, shortUrl)}</div>
       <div class="abs" style="right:26px;top:92px;text-align:center;background:var(--bg);padding:5px 5px 3px">${await qr(C.ink, 56)}<div class="lbl" style="margin-top:3px;font-size:4.8px">${t.scan}</div></div>
     </div></div>`;
 }
